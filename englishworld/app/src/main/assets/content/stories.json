@@ -1,0 +1,42 @@
+[
+  {
+    "id": "st_morning",
+    "title": "A Bright Morning",
+    "panels": [
+      {"order": 1, "icon": "wb_twilight", "label": "Wake up at 6 AM", "sentence": "Every morning, Priya wakes up at six o'clock."},
+      {"order": 2, "icon": "local_drink", "label": "Drink warm water", "sentence": "She drinks a glass of warm water and stretches."},
+      {"order": 3, "icon": "breakfast_dining", "label": "Eat healthy breakfast", "sentence": "Then she eats a healthy breakfast with her family."},
+      {"order": 4, "icon": "directions_bus", "label": "Go to college", "sentence": "Finally, she takes the bus to college with a smile."}
+    ]
+  },
+  {
+    "id": "st_market",
+    "title": "A Trip to the Market",
+    "panels": [
+      {"order": 1, "icon": "shopping_bag", "label": "Carry cloth bag", "sentence": "Raju carries a cloth bag and walks to the market."},
+      {"order": 2, "icon": "nutrition", "label": "Choose fresh fruit", "sentence": "He chooses sweet mangoes and crisp apples."},
+      {"order": 3, "icon": "payments", "label": "Pay the shopkeeper", "sentence": "He asks the price politely and pays with UPI."},
+      {"order": 4, "icon": "home", "label": "Return home happy", "sentence": "He returns home happy with fresh groceries."}
+    ]
+  },
+  {
+    "id": "st_rain",
+    "title": "A Rainy Afternoon",
+    "panels": [
+      {"order": 1, "icon": "cloud", "label": "Dark clouds appear", "sentence": "Dark clouds appear in the sky after lunch."},
+      {"order": 2, "icon": "umbrella", "label": "Open an umbrella", "sentence": "Meena opens her yellow umbrella before stepping out."},
+      {"order": 3, "icon": "emoji_food_beverage", "label": "Enjoy hot tea", "sentence": "At home, she enjoys a warm cup of ginger tea."},
+      {"order": 4, "icon": "menu_book", "label": "Read an English story", "sentence": "While it rains, she reads a short English story."}
+    ]
+  },
+  {
+    "id": "st_interview",
+    "title": "First Job Interview",
+    "panels": [
+      {"order": 1, "icon": "edit_note", "label": "Prepare answers", "sentence": "Kiran practises his introduction in front of a mirror."},
+      {"order": 2, "icon": "schedule", "label": "Arrive ten minutes early", "sentence": "He reaches the office ten minutes before the interview."},
+      {"order": 3, "icon": "handshake", "label": "Greet politely", "sentence": "He smiles, greets the panel, and answers clearly."},
+      {"order": 4, "icon": "celebration", "label": "Say thank you", "sentence": "Afterwards, he thanks them for the opportunity."}
+    ]
+  }
+]

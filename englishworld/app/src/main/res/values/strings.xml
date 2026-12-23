@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">EnglishWorld</string>
+    <string name="tagline">Think in Your Language. Speak Confidently in English.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_games">Games</string>
+    <string name="nav_speak">Speak</string>
+    <string name="nav_profile">Profile</string>
+    <string name="action_learn_english">Learn English</string>
+    <string name="action_speak_english">Speak English</string>
+    <string name="action_play_games">Play Games</string>
+    <string name="coach_title">My Language to English</string>
+    <string name="pronunciation_lab_title">Pronunciation Lab</string>
+    <string name="roleplay_title">Real-Life Roleplay</string>
+    <string name="adventure_map_title">Adventure Map</string>
+    <string name="daily_missions_title">Daily Missions</string>
+    <string name="revision_hub_title">Smart Revision</string>
+    <string name="achievements_title">Achievements</string>
+    <string name="settings_title">Settings</string>
+    <string name="mic_permission_rationale">Microphone access lets you practise speaking English and speak in Telugu, Tamil, Hindi, or English. Your recordings are never uploaded to a server. You can also type anytime.</string>
+    <string name="speech_unavailable_hint">Speech recognition is not available on this device right now. You can type your sentence instead.</string>
+    <string name="tts_unavailable_hint">English voice playback is not installed on this device. You can still read pronunciation guides and install a voice pack in Settings.</string>
+    <string name="offline_badge">Offline Ready • Free Forever</string>
+    <string name="cefr_disclaimer">Curriculum aligns broadly with CEFR A1–C1 outcomes. Completing the app does not grant an official CEFR certificate.</string>
+</resources>

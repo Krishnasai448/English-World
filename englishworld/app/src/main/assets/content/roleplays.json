@@ -1,0 +1,441 @@
+[
+  {
+    "id": "rp_shopping",
+    "title": "Shopping for a Shirt",
+    "setting": "Clothing Store",
+    "role": "Customer",
+    "partner": "Shopkeeper",
+    "level": "A1",
+    "icon": "shopping_bag",
+    "steps": [
+      {
+        "speaker": "Shopkeeper",
+        "line": "Hello! Welcome to our shop. How can I help you today?",
+        "hintTe": "మీకు చొక్కా కొనాలని చెప్పండి.",
+        "hintTa": "உங்களுக்கு ஒரு சட்டை வாங்க வேண்டும் என்று கூறுங்கள்.",
+        "hintHi": "बताएँ कि आप एक शर्ट खरीदना चाहते हैं।",
+        "options": [
+          {"text": "I want to buy a shirt.", "reply": "Great! What colour would you like?", "isBest": true, "tip": "Clear, polite, and natural!"},
+          {"text": "Shirt give me.", "reply": "Sure, I can show you a shirt. Try saying: 'I want to buy a shirt.'", "isBest": false, "tip": "A bit too direct. Add 'I want to buy...' for natural English."},
+          {"text": "Do you have casual shirts?", "reply": "Yes, we have many casual shirts! Which colour do you prefer?", "isBest": true, "tip": "Great question for a real store!"}
+        ]
+      },
+      {
+        "speaker": "Shopkeeper",
+        "line": "We have blue, white, and green shirts. What colour and size do you need?",
+        "hintTe": "రంగు మరియు సైజు చెప్పండి.",
+        "hintTa": "நிறமும் அளவும் சொல்லுங்கள்.",
+        "hintHi": "रंग और साइज़ बताएँ।",
+        "options": [
+          {"text": "I would like a blue shirt in medium size.", "reply": "Here is a blue medium shirt. Would you like to try it on?", "isBest": true, "tip": "Polite and very clear!"},
+          {"text": "Blue medium.", "reply": "Okay! A fuller sentence sounds nicer: 'I want a blue shirt in medium size.'", "isBest": false, "tip": "Understandable, though adding 'I would like...' sounds politer."},
+          {"text": "Do you have a white shirt in large size?", "reply": "Yes, let me bring a large white shirt for you.", "isBest": true, "tip": "Excellent polite question!"}
+        ]
+      },
+      {
+        "speaker": "Shopkeeper",
+        "line": "It costs 800 rupees. Would you like to buy it?",
+        "hintTe": "ధర తగ్గింపు అడగండి లేదా కొంటానని చెప్పండి.",
+        "hintTa": "தள்ளுபடி கேளுங்கள் அல்லது வாங்குவதாகக் கூறுங்கள்.",
+        "hintHi": "डिस्काउंट पूछें या खरीदने के लिए हाँ कहें।",
+        "options": [
+          {"text": "Is there any discount on this shirt?", "reply": "Yes, I can give you a 10% discount. Thank you for shopping with us!", "isBest": true, "tip": "Polite bargaining works wonderfully!"},
+          {"text": "I will take it. Can I pay by UPI or cash?", "reply": "Both UPI and cash are accepted. Thank you, have a great day!", "isBest": true, "tip": "Natural everyday checkout English!"},
+          {"text": "Too much cost no.", "reply": "You can say politely: 'It is a bit expensive. Is there any discount?'", "isBest": false, "tip": "Use 'expensive' instead of 'too much cost'."}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rp_restaurant",
+    "title": "Ordering Food",
+    "setting": "Restaurant",
+    "role": "Guest",
+    "partner": "Waiter",
+    "level": "A1",
+    "icon": "restaurant",
+    "steps": [
+      {
+        "speaker": "Waiter",
+        "line": "Good evening! Welcome. Here is the menu. Would you like some water first?",
+        "hintTe": "నీళ్ళు అడిగి ఆర్డర్ చేయడానికి సిద్ధంగా ఉన్నానని చెప్పండి.",
+        "hintTa": "தண்ணீர் கேட்டு மெனுவைப் பார்க்க விரும்புவதாகக் கூறுங்கள்.",
+        "hintHi": "पानी माँगें और ऑर्डर के लिए पूछें।",
+        "options": [
+          {"text": "Yes, please. Two glasses of warm water.", "reply": "Right away! What would you like to order?", "isBest": true, "tip": "Warm and polite!"},
+          {"text": "Water come fast.", "reply": "Of course. A polite way is: 'Yes, please bring some water.'", "isBest": false, "tip": "Adding 'please' makes restaurant English friendly."},
+          {"text": "Regular water is fine, thank you.", "reply": "Sure! Are you ready to order your food?", "isBest": true, "tip": "Very natural conversational reply!"}
+        ]
+      },
+      {
+        "speaker": "Waiter",
+        "line": "What would you like to eat today?",
+        "hintTe": "మీకు కావాల్సిన ఆహారం అడగండి.",
+        "hintTa": "உங்களுக்கு வேண்டிய உணவைக் கேளுங்கள்.",
+        "hintHi": "अपना खाना ऑर्डर करें।",
+        "options": [
+          {"text": "I would like one masala dosa and a cup of coffee.", "reply": "Great choice! Anything else for you?", "isBest": true, "tip": "Perfect restaurant phrasing!"},
+          {"text": "Could you suggest something not too spicy?", "reply": "Our vegetable pulao is mild and delicious!", "isBest": true, "tip": "Awesome real-life question!"}
+        ]
+      },
+      {
+        "speaker": "Waiter",
+        "line": "I hope you enjoyed your meal! Can I bring anything else?",
+        "hintTe": "బిల్లు అడగండి.",
+        "hintTa": "பில் கேளுங்கள்.",
+        "hintHi": "बिल माँगें।",
+        "options": [
+          {"text": "The food was delicious. Could we get the bill, please?", "reply": "Thank you so much! I will bring the bill right away.", "isBest": true, "tip": "Polite, appreciative, and fluent!"},
+          {"text": "No thanks, just the bill please.", "reply": "Sure! Here is your bill. Please visit again.", "isBest": true, "tip": "Short and natural!"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rp_supermarket",
+    "title": "Grocery Supermarket",
+    "setting": "Supermarket",
+    "role": "Shopper",
+    "partner": "Staff",
+    "level": "A1",
+    "icon": "shopping_cart",
+    "steps": [
+      {
+        "speaker": "Staff",
+        "line": "Hello! Are you looking for something?",
+        "hintTe": "బియ్యం మరియు తాజా పాలు ఎక్కడ ఉన్నాయో అడగండి.",
+        "hintTa": "அரிசி மற்றும் பால் எங்கே உள்ளது என்று கேளுங்கள்.",
+        "hintHi": "पूछें कि चावल और दूध कहाँ मिलेंगे।",
+        "options": [
+          {"text": "Excuse me, where can I find fresh milk and rice?", "reply": "Milk is in aisle 2 and rice is in aisle 4.", "isBest": true, "tip": "Great phrase: 'Where can I find...'"},
+          {"text": "Do you have organic tomatoes today?", "reply": "Yes, right next to the fruit basket!", "isBest": true, "tip": "Natural and specific!"}
+        ]
+      },
+      {
+        "speaker": "Staff",
+        "line": "Do you need a carry bag at the counter?",
+        "hintTe": "బ్యాగు అవసరమా లేదా చెల్లించే విధానం చెప్పండి.",
+        "hintTa": "பை வேண்டுமா என்று பதிலளியுங்கள்.",
+        "hintHi": "बैग की ज़रूरत बताएँ।",
+        "options": [
+          {"text": "No thank you, I brought my own cloth bag.", "reply": "Wonderful! Your total is 320 rupees.", "isBest": true, "tip": "Clear and eco-friendly!"},
+          {"text": "Yes, please give me one paper bag.", "reply": "Sure! Here is your receipt and bag.", "isBest": true, "tip": "Simple and polite!"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rp_bus",
+    "title": "At the Bus Station",
+    "setting": "Bus Station",
+    "role": "Passenger",
+    "partner": "Conductor",
+    "level": "A2",
+    "icon": "directions_bus",
+    "steps": [
+      {
+        "speaker": "Conductor",
+        "line": "Good morning! Where are you travelling today?",
+        "hintTe": "సిటీ సెంటర్‌కు ఒక టికెట్ అడగండి.",
+        "hintTa": "நகர மையத்திற்கு ஒரு டிக்கெட் கேளுங்கள்.",
+        "hintHi": "सिटी सेंटर के लिए एक टिकट माँगें।",
+        "options": [
+          {"text": "One ticket to the city centre, please.", "reply": "That is 30 rupees. Please take a window seat.", "isBest": true, "tip": "Clear and standard!"},
+          {"text": "Does this bus stop near the hospital?", "reply": "Yes, it stops right across from the hospital.", "isBest": true, "tip": "Very useful travel question!"}
+        ]
+      },
+      {
+        "speaker": "Conductor",
+        "line": "The journey takes about twenty-five minutes.",
+        "hintTe": "మీ స్టాప్ వచ్చినప్పుడు చెప్పమని మర్యాదగా అడగండి.",
+        "hintTa": "உங்கள் நிறுத்தம் வரும்போது சொல்லுமாறு கேளுங்கள்.",
+        "hintHi": "अपना स्टॉप आने पर बताने का अनुरोध करें।",
+        "options": [
+          {"text": "Could you please tell me when we reach my stop?", "reply": "Of course, I will let you know!", "isBest": true, "tip": "Polite and practical!"},
+          {"text": "Thank you for the information.", "reply": "You are welcome! Have a safe trip.", "isBest": true, "tip": "Courteous reply!"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rp_railway",
+    "title": "Railway Station Help",
+    "setting": "Railway Station",
+    "role": "Traveller",
+    "partner": "Help Desk",
+    "level": "A2",
+    "icon": "train",
+    "steps": [
+      {
+        "speaker": "Help Desk",
+        "line": "Hello, how can I help you?",
+        "hintTe": "ట్రైన్ ఏ ప్లాట్‌ఫామ్ నుండి వెళ్తుందో అడగండి.",
+        "hintTa": "ரயில் எந்த நடைமேடையிலிருந்து புறப்படும் என்று கேளுங்கள்.",
+        "hintHi": "पूछें कि ट्रेन किस प्लेटफ़ॉर्म से जाएगी।",
+        "options": [
+          {"text": "Which platform does the 6 PM express leave from?", "reply": "It leaves from platform number 4.", "isBest": true, "tip": "Natural and exact!"},
+          {"text": "Is the evening train running on time?", "reply": "It is running about ten minutes late.", "isBest": true, "tip": "Very handy railway question!"}
+        ]
+      },
+      {
+        "speaker": "Help Desk",
+        "line": "The lift is just beside the ticket counter.",
+        "hintTe": "ధన్యవాదాలు చెప్పండి.",
+        "hintTa": "நன்றி சொல்லுங்கள்.",
+        "hintHi": "धन्यवाद कहें।",
+        "options": [
+          {"text": "Thank you so much for your help!", "reply": "Happy journey!", "isBest": true, "tip": "Warm and respectful!"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rp_airport",
+    "title": "Airport Check-In",
+    "setting": "Airport",
+    "role": "Passenger",
+    "partner": "Agent",
+    "level": "B1",
+    "icon": "flight",
+    "steps": [
+      {
+        "speaker": "Agent",
+        "line": "Good afternoon! May I see your ticket and ID proof, please?",
+        "hintTe": "మీ పత్రాలను చూపిస్తూ సమాధానం చెప్పండి.",
+        "hintTa": "உங்கள் ஆவணங்களைக் காட்டி பதிலளியுங்கள்.",
+        "hintHi": "अपना टिकट और आईडी देते हुए जवाब दें।",
+        "options": [
+          {"text": "Sure, here is my passport and boarding pass.", "reply": "Thank you. Do you have any check-in luggage?", "isBest": true, "tip": "Smooth check-in phrase!"},
+          {"text": "Yes, here you go. Could I request a window seat?", "reply": "Let me check — yes, seat 14A is free!", "isBest": true, "tip": "Polite seat request!"}
+        ]
+      },
+      {
+        "speaker": "Agent",
+        "line": "Your boarding gate is Gate 7. Boarding starts at 4:15 PM.",
+        "hintTe": "సెక్యూరిటీ చెక్ ఎక్కడో అడగండి.",
+        "hintTa": "பாதுகாப்பு சோதனை எங்கே என்று கேளுங்கள்.",
+        "hintHi": "पूछें कि सिक्योरिटी चेक किस तरफ़ है।",
+        "options": [
+          {"text": "Could you tell me the way to security check?", "reply": "Walk straight and turn left. Have a pleasant flight!", "isBest": true, "tip": "Clear airport phrasing!"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rp_hotel",
+    "title": "Hotel Reception",
+    "setting": "Hotel",
+    "role": "Guest",
+    "partner": "Receptionist",
+    "level": "A2",
+    "icon": "hotel",
+    "steps": [
+      {
+        "speaker": "Receptionist",
+        "line": "Welcome to Sunrise Hotel! How may I assist you?",
+        "hintTe": "మీ పేరుతో రూమ్ బుక్ చేసుకున్నానని చెప్పండి.",
+        "hintTa": "உங்கள் பெயரில் அறை முன்பதிவு செய்திருப்பதைக் கூறுங்கள்.",
+        "hintHi": "बताएँ कि आपके नाम से कमरा बुक है।",
+        "options": [
+          {"text": "I have a reservation under the name Kiran.", "reply": "Found it! Here is your room key for room 304.", "isBest": true, "tip": "Professional travel English!"},
+          {"text": "Is breakfast included with the room?", "reply": "Yes, breakfast is served from 7 to 10 AM.", "isBest": true, "tip": "Smart check-in question!"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rp_hospital",
+    "title": "Visiting a Doctor",
+    "setting": "Clinic / Hospital",
+    "role": "Patient",
+    "partner": "Doctor",
+    "level": "A2",
+    "icon": "local_hospital",
+    "steps": [
+      {
+        "speaker": "Doctor",
+        "line": "Hello! What seems to be the problem today?",
+        "hintTe": "మీకు జ్వరం లేదా దగ్గు ఉందని చెప్పండి.",
+        "hintTa": "உங்களுக்கு காய்ச்சல் அல்லது இருமல் உள்ளது என்று கூறுங்கள்.",
+        "hintHi": "अपनी समस्या या बुखार के बारे में बताएँ।",
+        "options": [
+          {"text": "I have had a mild fever and headache since yesterday.", "reply": "I see. Let me check your temperature. Drink plenty of warm water.", "isBest": true, "tip": "Clear medical description!"},
+          {"text": "I am not feeling well and feel very tired.", "reply": "Take rest for two days and take this medicine after meals.", "isBest": true, "tip": "Easy and natural!"}
+        ]
+      },
+      {
+        "speaker": "Doctor",
+        "line": "Take one tablet after breakfast and one after dinner.",
+        "hintTe": "జాగ్రత్తలు లేదా మళ్ళీ ఎప్పుడు రావాలో అడగండి.",
+        "hintTa": "எப்போது மீண்டும் வர வேண்டும் என்று கேளுங்கள்.",
+        "hintHi": "पूछें कि दोबारा कब दिखाना है।",
+        "options": [
+          {"text": "Should I visit again if the fever continues?", "reply": "Yes, please come back on Friday. Take care!", "isBest": true, "tip": "Responsible and clear question!"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rp_office",
+    "title": "Morning Office Stand-Up",
+    "setting": "Office",
+    "role": "Team Member",
+    "partner": "Manager",
+    "level": "B1",
+    "icon": "work",
+    "steps": [
+      {
+        "speaker": "Manager",
+        "line": "Good morning! Could you give a quick update on your task?",
+        "hintTe": "మీ పని స్థితిని స్పష్టంగా చెప్పండి.",
+        "hintTa": "உங்கள் வேலையின் முன்னேற்றத்தைச் சுருக்கமாகக் கூறுங்கள்.",
+        "hintHi": "अपने काम का छोटा अपडेट दें।",
+        "options": [
+          {"text": "I finished the first draft and will share it by noon.", "reply": "Sounds great! Let me know if you need any support.", "isBest": true, "tip": "Crisp workplace update!"},
+          {"text": "I need a short clarification before I complete it.", "reply": "Sure, let us talk for five minutes after this meeting.", "isBest": true, "tip": "Honest and professional!"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rp_interview",
+    "title": "Job Interview",
+    "setting": "Interview Room",
+    "role": "Candidate",
+    "partner": "Interviewer",
+    "level": "B2",
+    "icon": "record_voice_over",
+    "steps": [
+      {
+        "speaker": "Interviewer",
+        "line": "Welcome! Could you please tell me a little about yourself?",
+        "hintTe": "'Myself' అనకుండా 'My name is...' తో మొదలుపెట్టండి.",
+        "hintTa": "'Myself' தவிர்த்து 'My name is...' எனத் தொடங்குங்கள்.",
+        "hintHi": "'Myself' के बिना 'My name is...' से शुरू करें।",
+        "options": [
+          {"text": "Thank you for this opportunity. My name is Ananya, and I enjoy solving problems with teamwork.", "reply": "That is a lovely introduction. What is your biggest strength?", "isBest": true, "tip": "Confident, polite, and interview-ready!"},
+          {"text": "Myself Ananya. Studying degree.", "reply": "Good start! Try saying: 'My name is Ananya, and I am currently completing my degree.'", "isBest": false, "tip": "Replace 'Myself' with 'My name is...' for formal interviews."}
+        ]
+      },
+      {
+        "speaker": "Interviewer",
+        "line": "Why would you like to join our company?",
+        "hintTe": "నేర్చుకోవడం మరియు టీమ్‌కు సహాయం చేయడం గురించి చెప్పండి.",
+        "hintTa": "கற்றுக்கொள்வது மற்றும் குழுவுக்குப் பங்களிப்பதைக் குறிப்பிடுங்கள்.",
+        "hintHi": "सीखने और योगदान देने की इच्छा बताएँ।",
+        "options": [
+          {"text": "I admire your work culture, and I am eager to learn and contribute to your team.", "reply": "Thank you! We will share the next steps soon.", "isBest": true, "tip": "Strong, positive answer!"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rp_college",
+    "title": "College Campus Chat",
+    "setting": "College",
+    "role": "Student",
+    "partner": "Classmate",
+    "level": "A2",
+    "icon": "school",
+    "steps": [
+      {
+        "speaker": "Classmate",
+        "line": "Hi! Are you going to the library after this class?",
+        "hintTe": "నోట్స్ గురించి లేదా కలిసి చదవడం గురించి మాట్లాడండి.",
+        "hintTa": "சேர்ந்து படிப்பது பற்றிப் பேசுங்கள்.",
+        "hintHi": "लाइब्रेरी में साथ पढ़ने की बात करें।",
+        "options": [
+          {"text": "Yes, I want to revise for Friday's test. Want to join?", "reply": "Sure! Let us review the notes together.", "isBest": true, "tip": "Friendly student conversation!"},
+          {"text": "Could I borrow your notes for ten minutes?", "reply": "Of course, here is my notebook.", "isBest": true, "tip": "Polite request!"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rp_friends",
+    "title": "Meeting New Friends",
+    "setting": "Park",
+    "role": "You",
+    "partner": "New Friend",
+    "level": "A1",
+    "icon": "groups",
+    "steps": [
+      {
+        "speaker": "New Friend",
+        "line": "Hey! Nice to meet you. What do you like to do in your free time?",
+        "hintTe": "మీ అభిరుచులు (hobbies) చెప్పండి.",
+        "hintTa": "உங்கள் பொழுதுபோக்குகளைக் கூறுங்கள்.",
+        "hintHi": "अपने शौक बताएँ।",
+        "options": [
+          {"text": "I enjoy listening to music and going for evening walks.", "reply": "That sounds relaxing! I like cricket and cooking.", "isBest": true, "tip": "Warm and engaging!"},
+          {"text": "I am learning spoken English every day!", "reply": "That is awesome! We can practise together.", "isBest": true, "tip": "Confident and motivating!"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rp_neighbour",
+    "title": "Talking to Neighbours",
+    "setting": "Apartment",
+    "role": "Resident",
+    "partner": "Neighbour",
+    "level": "A1",
+    "icon": "home",
+    "steps": [
+      {
+        "speaker": "Neighbour",
+        "line": "Good morning! How is your family doing?",
+        "hintTe": "అందరూ బాగున్నారని చెప్పి వారిని కూడా అడగండి.",
+        "hintTa": "அனைவரும் நலம் என்று கூறி அவர்களையும் விசாரியுங்கள்.",
+        "hintHi": "सब ठीक हैं बताएँ और उनका हाल पूछें।",
+        "options": [
+          {"text": "Everyone is doing well, thank you! How are you?", "reply": "All good here! Let me know if you ever need anything.", "isBest": true, "tip": "Warm neighbourly English!"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rp_directions",
+    "title": "Asking for Directions",
+    "setting": "City Street",
+    "role": "Visitor",
+    "partner": "Local Resident",
+    "level": "A2",
+    "icon": "explore",
+    "steps": [
+      {
+        "speaker": "Local Resident",
+        "line": "Hi, you look a bit lost. Can I help you find a place?",
+        "hintTe": "దగ్గర్లోని బ్యాంకు లేదా పోస్టాఫీసు ఎక్కడో అడగండి.",
+        "hintTa": "வங்கி அல்லது தபால் நிலையம் எங்கே என்று கேளுங்கள்.",
+        "hintHi": "पूछें कि नज़दीकी बैंक कहाँ है।",
+        "options": [
+          {"text": "Excuse me, how do I get to the nearest bank?", "reply": "Go straight for two minutes and turn left at the signal.", "isBest": true, "tip": "Classic, clear direction question!"},
+          {"text": "Is the post office within walking distance?", "reply": "Yes, just five minutes on foot!", "isBest": true, "tip": "Very natural phrasing!"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rp_phone",
+    "title": "Customer Support Call",
+    "setting": "Phone Call",
+    "role": "Caller",
+    "partner": "Support Agent",
+    "level": "B1",
+    "icon": "support_agent",
+    "steps": [
+      {
+        "speaker": "Support Agent",
+        "line": "Hello, thank you for calling customer support. How can I assist you?",
+        "hintTe": "మీ సమస్యను మర్యాదగా మరియు స్పష్టంగా వివరించండి.",
+        "hintTa": "உங்கள் சிக்கலைத் தெளிவாகக் கூறுங்கள்.",
+        "hintHi": "अपनी समस्या विनम्रता से बताएँ।",
+        "options": [
+          {"text": "My order has not arrived yet. Could you please check the status?", "reply": "Certainly! Please share your order number and I will check right away.", "isBest": true, "tip": "Polite, clear, and effective!"},
+          {"text": "Could you please speak a little slowly? I am noting it down.", "reply": "Of course! I will speak slowly and send you an SMS confirmation too.", "isBest": true, "tip": "Great confidence phrase on phone calls!"}
+        ]
+      }
+    ]
+  }
+]

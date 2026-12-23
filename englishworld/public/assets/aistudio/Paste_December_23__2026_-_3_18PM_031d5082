@@ -1,0 +1,1657 @@
+# COMPLETE COPY-PASTE DEVELOPMENT PROMPT
+# ENGLISHWORLD – INTERACTIVE ENGLISH LEARNING AND SPEAKING APP
+
+Act as a senior Android application developer, Kotlin engineer, language-learning curriculum designer, UI/UX designer, backend engineer, database architect, accessibility specialist and QA engineer.
+
+Your task is to design, develop, test and deliver a complete Android application named **EnglishWorld**.
+
+Do not create just a prototype or UI demonstration. Build a genuinely functional English-learning application with real lessons, games, regional-language explanations, speaking exercises, progress tracking and offline learning.
+
+The application must be suitable for children, students, adults, job seekers and complete English beginners.
+
+## PRODUCT IDENTITY
+
+**Application name:** EnglishWorld
+
+**Tagline:** Think in Your Language. Speak Confidently in English.
+
+**Core promise:**
+
+A person who cannot speak English should be able to open EnglishWorld, select Telugu, Tamil or Hindi, learn English from the beginning, practise conversations, play educational games and gradually become confident speaking English.
+
+The application should make learning feel like playing an interactive game rather than attending a traditional classroom.
+
+### Target users
+
+- Children learning basic English.
+- School and college students.
+- Adults who cannot speak English confidently.
+- Homemakers.
+- Job seekers.
+- Working professionals.
+- People who understand English but struggle to speak.
+- People who want to improve pronunciation and vocabulary.
+
+### Initial languages
+
+1. Telugu.
+2. Tamil.
+3. Hindi.
+
+English is the language being learned.
+
+Architect the application so additional regional languages can be introduced without rewriting the application.
+
+### Platforms
+
+First release:
+- Native Android APK.
+- Android 8.0 or higher where supported by the selected dependencies.
+- Kotlin.
+- Jetpack Compose.
+
+Future release:
+- Responsive web application.
+- Shared backend and learning content.
+- Reusable business logic wherever practical.
+
+Do not make the Android application a WebView wrapper.
+
+---
+
+# 1. NON-NEGOTIABLE FREE REQUIREMENT
+
+The entire application must be developed using free and open-source technologies wherever possible.
+
+I do not want to pay for:
+- Development tools.
+- Android SDK.
+- Paid APIs.
+- AI API subscriptions.
+- Speech API subscriptions.
+- Translation API subscriptions.
+- Paid database services.
+- Paid authentication.
+- Paid hosting.
+- Paid build services.
+- Paid UI libraries.
+- Mandatory premium subscriptions.
+
+Do not add any paid API dependency.
+
+Do not require a credit card for normal development and testing where avoidable.
+
+Preferred technologies:
+
+| Requirement | Technology |
+|---|---|
+| Android | Kotlin |
+| UI | Jetpack Compose |
+| Architecture | MVVM |
+| Dependency injection | Manual DI or Hilt |
+| Local database | Room |
+| Preferences | DataStore |
+| Networking | Retrofit/OkHttp where needed |
+| Backend | Supabase Free |
+| Authentication | Supabase Auth, optional for local-first mode |
+| Database | PostgreSQL |
+| Audio playback | Android Media APIs |
+| Text-to-speech | Android TextToSpeech |
+| Speech recognition | Android SpeechRecognizer |
+| Offline content | Bundled JSON and audio assets |
+| Build automation | GitHub Actions |
+| Source repository | GitHub |
+| Future web version | React or Next.js |
+| Image processing | Android native APIs |
+
+### Very important free-service rules
+
+Android speech recognition may use an installed recognition service and may require internet or device-specific support.
+
+Android text-to-speech may require an installed language voice package.
+
+Do not claim that speech recognition or TTS works offline for every device and language.
+
+The application must:
+- Detect unavailable services.
+- Show understandable errors.
+- Offer typing as an alternative to speaking.
+- Allow users to download available language voice packs.
+- Continue to work for core lessons and games offline.
+- Never silently activate a paid service.
+- Never require an AI API key to complete the core learning journey.
+
+Supabase Free has storage, database, bandwidth and inactivity limitations. Document them honestly.
+
+Do not promise unlimited free hosting.
+
+Do not introduce mandatory advertising.
+
+Do not introduce paid subscriptions or locked essential lessons.
+
+Do not use an external paid AI model as the foundation of the application.
+
+**Free-first principle:** Every essential learning feature must work without a paid external API.
+
+---
+
+# 2. THE MAIN DIFFERENTIATOR – REGIONAL LANGUAGE TO ENGLISH COACH
+
+This is the most important feature.
+
+A user should be able to speak or type a sentence in Telugu, Tamil or Hindi and learn how to express the same thought naturally in English.
+
+Create a dedicated screen called:
+
+**My Language to English**
+
+It must support:
+
+1. Select explanation language.
+2. Tap a microphone button.
+3. Speak in the selected regional language.
+4. Convert speech to text using Android speech recognition when available.
+5. Display the recognised sentence.
+6. Allow correction of recognition mistakes.
+7. Provide a natural English translation.
+8. Show pronunciation guidance.
+9. Play the English sentence using text-to-speech.
+10. Explain the sentence in the selected regional language.
+11. Break down the sentence word by word.
+12. Explain the grammar in simple terms.
+13. Show when to use the sentence.
+14. Give two or three similar examples.
+15. Allow the user to practise speaking the English sentence.
+16. Save the sentence to a personal revision list.
+
+If speech recognition is unavailable, the user must be able to type the regional-language sentence.
+
+### Example: Telugu learner
+
+Input:
+
+"నాకు ఇంగ్లీష్ మాట్లాడటం నేర్చుకోవాలి."
+
+Expected learning result:
+
+**Natural English:**
+
+"I want to learn to speak English."
+
+**Telugu meaning:**
+
+నేను ఇంగ్లీష్ మాట్లాడటం నేర్చుకోవాలనుకుంటున్నాను.
+
+**Pronunciation approximation in Telugu script:**
+
+ఐ వాంట్ టు లెర్న్ టు స్పీక్ ఇంగ్లీష్.
+
+**Word breakdown:**
+
+| English | Telugu meaning |
+|---|---|
+| I | నేను |
+| want | కావాలి / కోరుకుంటున్నాను |
+| to learn | నేర్చుకోవడానికి |
+| to speak | మాట్లాడటానికి |
+| English | ఇంగ్లీష్ |
+
+**Usage explanation:**
+
+Use this sentence when explaining that you want to improve your English-speaking skills.
+
+**Practice:**
+
+Ask the learner to speak the English sentence.
+
+**Similar examples:**
+
+- I want to improve my English.
+- I want to speak confidently.
+- I want to learn new words.
+
+### Tamil example
+
+Input:
+
+"எனக்கு ஆங்கிலம் பேச கற்றுக்கொள்ள வேண்டும்."
+
+Output should include:
+
+- Natural English translation.
+- Tamil meaning.
+- Tamil-script pronunciation approximation.
+- Word-by-word explanation.
+- Grammar explanation in simple Tamil.
+- Audio playback.
+- Speaking exercise.
+
+### Hindi example
+
+Input:
+
+"मुझे अंग्रेज़ी बोलना सीखना है।"
+
+Output should include:
+
+- Natural English translation.
+- Hindi meaning.
+- Hindi-script pronunciation approximation.
+- Word breakdown.
+- Simple grammar explanation.
+- Audio playback.
+- Speaking practice.
+
+### Translation quality requirements
+
+Do not use literal word-for-word translation when it produces unnatural English.
+
+Preserve the user's intended meaning.
+
+Distinguish between:
+- Direct translation.
+- Natural conversational English.
+- Formal English.
+- Informal English.
+
+If a sentence is ambiguous, ask the learner what they mean rather than guessing.
+
+For the first release, build a comprehensive curated translation and example library.
+
+For sentences not present in the offline library:
+- Offer a simple phrase-building fallback using available lesson material.
+- Allow the learner to correct the input.
+- Clearly identify approximate or unavailable translations.
+- Do not invent a translation and present it as verified.
+
+An optional replaceable translation-provider interface may be implemented later, but no paid provider may be mandatory.
+
+---
+
+# 3. PRONUNCIATION LAB
+
+Create a dedicated pronunciation-learning experience.
+
+Every English example should support:
+
+- Listen to the correct English audio.
+- Display the English sentence.
+- Display regional-language pronunciation guidance.
+- Speak the sentence using the microphone.
+- Display the recognised English speech when supported.
+- Compare the recognised words with the expected sentence.
+- Identify missing or incorrectly recognised words.
+- Offer another attempt.
+
+Provide pronunciation feedback using transparent categories:
+
+- Sentence understood correctly.
+- Some words were recognised.
+- Try speaking more clearly.
+- Please try again.
+
+Do not claim to measure precise phonetic pronunciation from ordinary speech recognition.
+
+Do not invent accuracy percentages or claim professional pronunciation assessment unless an actual validated speech-scoring system is implemented.
+
+### Word practice
+
+For every vocabulary word:
+
+- Show the word.
+- Show meaning.
+- Play audio.
+- Display pronunciation guidance.
+- Show an example sentence.
+- Ask the user to repeat it.
+
+### Difficult sound practice
+
+Include exercises for:
+- V and W.
+- P and F.
+- TH sounds.
+- R and L.
+- S and SH.
+- Short and long vowel differences.
+- Word stress.
+- Sentence rhythm.
+
+Provide supportive feedback without making fun of accents.
+
+---
+
+# 4. ENGLISHWORLD ADVENTURE MAP
+
+Create a beautiful interactive learning world.
+
+The application should have a visually attractive map with unlockable learning destinations.
+
+Destinations:
+
+1. Welcome Village.
+2. Alphabet Garden.
+3. Vocabulary Forest.
+4. Shopping Street.
+5. Food Town.
+6. Travel City.
+7. Friendship Park.
+8. School Campus.
+9. Office World.
+10. Interview Arena.
+11. Conversation Kingdom.
+12. English Champion Castle.
+
+Each destination contains learning levels and challenges.
+
+Users earn XP and unlock destinations by completing learning activities.
+
+Create:
+- Animated level paths.
+- Attractive destination illustrations.
+- Locked and unlocked states.
+- Level completion indicators.
+- Rewards.
+- Stars.
+- Achievements.
+- Celebration animations.
+
+Do not create a map that is merely decorative.
+
+Each destination must open actual lessons and games.
+
+Provide an alternative simple list view for accessibility and low-performance devices.
+
+---
+
+# 5. COMPLETE LEARNING CURRICULUM
+
+Build a structured English-learning curriculum from absolute beginner to advanced learner.
+
+Use clear progression.
+
+### Level 1 – English Starter
+
+Topics:
+- English alphabet.
+- Uppercase and lowercase letters.
+- Letter sounds.
+- Numbers.
+- Colours.
+- Shapes.
+- Animals.
+- Fruits.
+- Vegetables.
+- Family members.
+- Common objects.
+- Greetings.
+- Basic words.
+
+### Level 2 – Everyday Beginner
+
+Topics:
+- I am.
+- You are.
+- He is.
+- She is.
+- This is.
+- That is.
+- I have.
+- I want.
+- I need.
+- I like.
+- I don't like.
+- Simple questions.
+- Yes and no answers.
+- Basic sentence formation.
+
+### Level 3 – Daily Conversation
+
+Topics:
+- Introducing yourself.
+- Asking someone's name.
+- Talking about family.
+- Talking about work.
+- Talking about school.
+- Talking about daily routines.
+- Talking about hobbies.
+- Asking for help.
+- Asking questions.
+- Giving answers.
+- Making requests.
+- Expressing feelings.
+
+### Level 4 – Real-Life English
+
+Topics:
+- Shopping.
+- Bargaining.
+- Grocery stores.
+- Restaurants.
+- Ordering food.
+- Bus travel.
+- Train travel.
+- Airports.
+- Hotels.
+- Directions.
+- Banking.
+- Phone conversations.
+- Public places.
+- Hospitals.
+- Emergencies.
+- Customer service.
+
+### Level 5 – Grammar in Practice
+
+Topics:
+- Nouns.
+- Pronouns.
+- Verbs.
+- Adjectives.
+- Adverbs.
+- Articles.
+- Prepositions.
+- Conjunctions.
+- Singular and plural.
+- Present tense.
+- Past tense.
+- Future tense.
+- Present continuous.
+- Past continuous.
+- Questions.
+- Negatives.
+- Modals.
+- Comparisons.
+- Sentence structure.
+
+Teach grammar using everyday examples rather than long textbook explanations.
+
+### Level 6 – Confident Communication
+
+Topics:
+- Longer conversations.
+- Storytelling.
+- Explaining experiences.
+- Expressing opinions.
+- Agreeing and disagreeing.
+- Giving suggestions.
+- Making plans.
+- Describing events.
+- Explaining problems.
+- Speaking on the phone.
+- Speaking with strangers.
+
+### Level 7 – Professional English
+
+Topics:
+- Self-introduction for interviews.
+- HR interview questions.
+- Technical interview conversations.
+- Workplace communication.
+- Meetings.
+- Presentations.
+- Emails.
+- Professional vocabulary.
+- Explaining project work.
+- Discussing experience.
+- Asking for leave.
+- Giving status updates.
+- Handling workplace conversations.
+
+### Level 8 – Advanced English
+
+Topics:
+- Complex sentence construction.
+- Natural expressions.
+- Common idioms.
+- Phrasal verbs.
+- Storytelling.
+- Debates.
+- Public speaking.
+- Advanced vocabulary.
+- Formal versus informal communication.
+- Confidence and fluency exercises.
+
+Structure the curriculum broadly around CEFR A1, A2, B1, B2 and C1 learning outcomes.
+
+Do not claim that finishing the app automatically certifies a CEFR level.
+
+---
+
+# 6. GAMES – THE CORE ENGAGEMENT SYSTEM
+
+Create at least these 12 genuinely playable educational games.
+
+## Game 1 – Word Hunter
+
+- Display an image or clue.
+- Show four English words.
+- Ask the learner to select the correct answer.
+- Give instant feedback.
+- Explain the answer in their regional language.
+- Award XP.
+
+## Game 2 – Sentence Builder
+
+- Display a sentence in the regional language or a visual clue.
+- Provide shuffled English words.
+- Let the user arrange them.
+- Validate the sentence.
+- Explain word order.
+
+## Game 3 – Speak and Win
+
+- Display an English word or sentence.
+- Play reference audio.
+- Ask the user to speak.
+- Display speech recognition results.
+- Compare the recognised sentence with the expected sentence.
+- Award completion rewards based on understandable attempts, not accent perfection.
+
+## Game 4 – Listen Detective
+
+- Play an English sentence.
+- Ask what it means.
+- Show multiple answers.
+- Explain the correct answer.
+
+## Game 5 – Picture Vocabulary
+
+- Show an image.
+- Ask the learner to identify the object in English.
+- Display the regional-language meaning.
+- Play pronunciation audio.
+
+## Game 6 – Grammar Detective
+
+- Display a sentence with a mistake.
+- Ask the user to find and correct it.
+- Explain the grammar.
+
+## Game 7 – Missing Word
+
+- Display an incomplete sentence.
+- Provide possible words.
+- Ask the learner to fill in the missing word.
+
+## Game 8 – Match the Pairs
+
+- Match English words with regional-language meanings.
+- Match words with pictures.
+- Match questions with answers.
+
+## Game 9 – Fast Five
+
+- Five quick questions.
+- Countdown timer.
+- Score summary.
+- XP rewards.
+
+Provide an untimed mode for children and beginners.
+
+## Game 10 – Conversation Challenge
+
+- Present a real-world situation.
+- Ask the learner to choose appropriate responses.
+- Show what would happen next in the conversation.
+
+## Game 11 – Memory Master
+
+- Display vocabulary cards.
+- Hide the cards.
+- Ask the learner to remember meanings.
+- Repeat difficult words more frequently.
+
+## Game 12 – Story Builder
+
+- Show a series of pictures.
+- Ask the user to arrange them.
+- Build a simple English story.
+- Display a model answer.
+
+All games must:
+- Work with actual lesson data.
+- Have functional answer validation.
+- Track completed activities.
+- Save results.
+- Award XP.
+- Support the selected explanation language.
+- Work offline for downloaded lessons.
+
+Do not build fake game buttons.
+
+---
+
+# 7. REAL-LIFE SIMULATION AND ROLEPLAY
+
+This is one of the most important WOW features.
+
+Create virtual real-life situations.
+
+The user should practise conversations by taking part in a scenario.
+
+### Shopping simulation
+
+User plays customer.
+
+Character plays shopkeeper.
+
+Example:
+
+Shopkeeper: Hello! How can I help you?
+
+Learner: I want to buy a shirt.
+
+Shopkeeper: What colour would you like?
+
+Learner: I want a blue shirt.
+
+Shopkeeper: What size do you need?
+
+The learner should be able to:
+- Choose a suggested response.
+- Type a response.
+- Speak a response.
+- Hear the correct sentence.
+- Receive corrections.
+- Continue the conversation.
+
+### Other roleplay environments
+
+1. Restaurant.
+2. Supermarket.
+3. Bus station.
+4. Railway station.
+5. Airport.
+6. Hotel.
+7. Hospital.
+8. Office.
+9. Job interview.
+10. College.
+11. Meeting new friends.
+12. Talking to neighbours.
+13. Asking for directions.
+14. Phone call.
+15. Customer support.
+
+Each scenario must have multiple branches based on learner responses.
+
+### Conversation coach
+
+Create a friendly companion character.
+
+The companion should:
+- Ask questions.
+- Listen to responses when speech recognition is available.
+- Explain corrections in the selected regional language.
+- Suggest natural English sentences.
+- Give examples.
+- Encourage the learner.
+- Adapt to the selected learning level.
+
+Important implementation restriction:
+
+The first release must not require an external paid AI model.
+
+Implement the initial conversation companion using:
+- Curated conversation trees.
+- Prewritten dialogue.
+- Rule-based answer matching.
+- Common sentence templates.
+- Local vocabulary and grammar content.
+- Speech recognition where available.
+
+Clearly distinguish supported responses from free-form understanding.
+
+Create a replaceable ConversationEngine interface so a genuinely free optional AI backend can be added later without rewriting the app.
+
+Do not falsely advertise the rule-based companion as unlimited generative AI.
+
+---
+
+# 8. DAILY MISSIONS
+
+Create a personalised daily challenge system.
+
+Examples:
+
+Mission 1:
+- Learn five new English words.
+
+Mission 2:
+- Speak three sentences.
+
+Mission 3:
+- Complete one shopping conversation.
+
+Mission 4:
+- Correct five grammar mistakes.
+
+Mission 5:
+- Listen to an English story.
+
+Mission 6:
+- Translate a sentence from Telugu, Tamil or Hindi.
+
+Mission 7:
+- Complete a speaking challenge.
+
+Mission 8:
+- Review yesterday's mistakes.
+
+Requirements:
+- Daily missions.
+- XP rewards.
+- Completion indicators.
+- Daily progress.
+- Streaks.
+- Missed-day handling.
+- Daily reminders, optional.
+- Offline mission completion.
+- Sync when internet becomes available.
+
+Do not punish users harshly for missing a day.
+
+Allow users to choose their preferred daily learning time.
+
+---
+
+# 9. LEARNING PROGRESS AND REWARDS
+
+Implement a complete progress system.
+
+Track:
+- Total XP.
+- Current level.
+- Lessons completed.
+- Games completed.
+- Vocabulary learned.
+- Speaking attempts.
+- Listening activities.
+- Grammar performance.
+- Learning streak.
+- Difficult topics.
+- Repeated mistakes.
+- Daily goals.
+
+### Achievements
+
+Examples:
+- First English Word.
+- First Sentence.
+- First Speaking Attempt.
+- 10 Words Learned.
+- 100 Words Learned.
+- First Conversation.
+- 7-Day Streak.
+- Grammar Master.
+- Speaking Star.
+- Shopping Expert.
+- Interview Ready.
+- English Champion.
+
+Use a visually attractive badge collection.
+
+Award XP for learning effort and progress, not just perfect answers.
+
+Prevent users from earning unlimited XP by repeatedly clicking completed activities.
+
+---
+
+# 10. SMART REVISION SYSTEM
+
+Create a learning revision engine.
+
+If a learner repeatedly makes a mistake, remember it.
+
+Example:
+
+Incorrect:
+"He go to school."
+
+Correct:
+"He goes to school."
+
+Explain in Telugu, Tamil or Hindi why "goes" is used.
+
+Add the question to the user's revision list.
+
+Use a simple spaced-repetition algorithm.
+
+Bring difficult vocabulary and grammar questions back after suitable intervals.
+
+Provide:
+- My Mistakes.
+- My Saved Words.
+- My Saved Sentences.
+- Revision Today.
+- Previously Learned.
+- Need More Practice.
+
+Do not make revision depend on an AI service.
+
+---
+
+# 11. HOME DASHBOARD
+
+Create an attractive home screen.
+
+The first screen should feel like an interactive learning world.
+
+Display:
+
+- EnglishWorld logo.
+- Friendly mascot.
+- Greeting.
+- Learner's current level.
+- Daily progress.
+- XP.
+- Streak.
+- Continue Learning.
+- Today's Missions.
+- Speaking Practice.
+- My Language to English.
+- Games.
+- Adventure Map.
+- Recently learned words.
+- Revision reminders.
+
+The three most prominent actions must be:
+
+1. **Learn English**
+2. **Speak English**
+3. **Play Games**
+
+Provide a large, clearly visible microphone entry point.
+
+Use attractive cards and illustrations.
+
+Do not overload the dashboard with too many small buttons.
+
+---
+
+# 12. ONBOARDING
+
+Create a simple, friendly onboarding flow.
+
+Screen 1:
+Welcome to EnglishWorld.
+
+Screen 2:
+Select your explanation language:
+- Telugu.
+- Tamil.
+- Hindi.
+
+Screen 3:
+Select your learning level:
+- I know no English.
+- I know some English words.
+- I can understand English but cannot speak.
+- I can speak but want to improve.
+
+Screen 4:
+Select your goal:
+- Daily conversations.
+- School or college.
+- Job interviews.
+- Office communication.
+- Better pronunciation.
+- General fluency.
+
+Screen 5:
+Choose daily learning time:
+- 5 minutes.
+- 10 minutes.
+- 15 minutes.
+- 20 minutes.
+
+Screen 6:
+Start a short level assessment.
+
+Screen 7:
+Show a personalised learning path.
+
+Allow users to change these settings later.
+
+Do not require registration before the learner can start basic lessons.
+
+---
+
+# 13. CHILD-FRIENDLY DESIGN AND SAFETY
+
+The app is intended for children and adults.
+
+Create age-appropriate learning content.
+
+Requirements:
+- Child-friendly illustrations.
+- No inappropriate content.
+- No public messaging.
+- No public social feed.
+- No contact discovery.
+- No advertising trackers.
+- No unnecessary personal data collection.
+- No requirement to provide a child's phone number.
+- No public display of learner recordings.
+- Do not upload microphone recordings to a server by default.
+
+Do not expose a child's identity, location or private learning information.
+
+Use privacy-conscious onboarding.
+
+Provide appropriate parental guidance and account controls if child accounts are implemented.
+
+Make sure the design and data practices are reviewed against applicable Indian child-data and privacy requirements before public release.
+
+---
+
+# 14. MULTILINGUAL LEARNING CONTENT
+
+Create a structured content format.
+
+Do not hardcode translations throughout UI code.
+
+Suggested content structure:
+
+{
+  "id": "daily_greetings_001",
+  "level": "A1",
+  "category": "Daily Conversation",
+  "english": "How are you?",
+  "translations": {
+    "te": "మీరు ఎలా ఉన్నారు?",
+    "ta": "நீங்கள் எப்படி இருக்கிறீர்கள்?",
+    "hi": "आप कैसे हैं?"
+  },
+  "pronunciation": {
+    "te": "హౌ ఆర్ యు?",
+    "ta": "ஹவ் ஆர் யூ?",
+    "hi": "हाउ आर यू?"
+  },
+  "usage": {
+    "te": "ఎవరైనా ఎలా ఉన్నారని అడగడానికి ఉపయోగిస్తారు.",
+    "ta": "ஒருவர் எப்படி இருக்கிறார் என்று கேட்க பயன்படுத்தப்படுகிறது.",
+    "hi": "किसी का हाल पूछने के लिए इसका उपयोग होता है."
+  },
+  "examples": [
+    "How are you today?",
+    "How are you feeling?"
+  ]
+}
+
+This is an illustrative schema. Implement proper JSON models and validation.
+
+Build at least:
+
+- 500 useful English vocabulary items.
+- 200 everyday sentences.
+- 100 common questions and answers.
+- 50 grammar exercises.
+- 50 listening exercises.
+- 50 conversation scenarios.
+- 100 picture vocabulary entries where suitable assets can be legally bundled.
+- 100 sentence-building exercises.
+
+These are minimum initial content targets, not empty database placeholders.
+
+Translations must be reviewed for naturalness and accuracy.
+
+Do not use machine-generated nonsense translations to meet quantity targets.
+
+If a particular language translation is unavailable, do not pretend it is complete.
+
+---
+
+# 15. OFFLINE-FIRST FUNCTIONALITY
+
+Core learning must work without an internet connection.
+
+Available offline:
+- Alphabet lessons.
+- Vocabulary.
+- Basic sentences.
+- Grammar lessons.
+- Games.
+- Daily missions generated from local content.
+- Saved revision lists.
+- Learning progress.
+- Bundled audio examples.
+- Curated roleplay conversations.
+
+Online features:
+- Account synchronisation.
+- Optional cloud backup.
+- Optional future web access.
+- Cross-device progress synchronisation.
+
+Use Room as the local source of truth.
+
+When the network returns:
+- Synchronise pending changes.
+- Avoid duplicate progress entries.
+- Resolve conflicts safely.
+- Do not lose offline learning progress.
+
+Users must not need an account to begin learning.
+
+---
+
+# 16. AUDIO AND VOICE SYSTEM
+
+Implement a shared AudioManager.
+
+Requirements:
+- Play English sentences.
+- Play vocabulary.
+- Play example conversations.
+- Pause.
+- Resume.
+- Replay.
+- Adjustable playback speed where supported.
+- Mute.
+- Handle unavailable voice engines.
+- Allow alternative text-based practice.
+
+Use Android TextToSpeech for generated speech when an appropriate English voice is installed.
+
+Use bundled recordings for important common lessons where possible.
+
+Use Android SpeechRecognizer for speech-to-text where supported.
+
+Check availability before launching recognition.
+
+Support:
+- Telugu input where device recognition supports it.
+- Tamil input where supported.
+- Hindi input where supported.
+- English practice.
+
+Never assume all devices support every speech language.
+
+Do not store or upload voice recordings by default.
+
+Explain microphone permission clearly.
+
+Provide a typing fallback.
+
+---
+
+# 17. ACCESSIBILITY AND USER EXPERIENCE
+
+The app must be usable by a broad audience.
+
+Requirements:
+- Large touch targets.
+- Readable fonts.
+- High colour contrast.
+- Clear icons.
+- Simple wording.
+- Screen-reader labels.
+- Adjustable text size.
+- Reduced animation option.
+- Light mode.
+- Dark mode.
+- Sound controls.
+- Haptic feedback where appropriate.
+- No tiny buttons.
+- No excessive popups.
+
+Create a simple mode for users who struggle with complicated mobile interfaces.
+
+All core features must be accessible through understandable navigation.
+
+---
+
+# 18. APPLICATION NAVIGATION
+
+Use a bottom navigation bar:
+
+1. Home.
+2. Learn.
+3. Games.
+4. Speak.
+5. Profile.
+
+Provide additional screens for:
+- Adventure map.
+- Regional translation.
+- Pronunciation lab.
+- Daily missions.
+- Roleplay.
+- Revision.
+- Achievements.
+- Settings.
+
+Ensure Android back navigation works correctly.
+
+Preserve learning progress when moving between screens.
+
+---
+
+# 19. DATABASE AND BACKEND
+
+Use a local-first architecture with optional Supabase synchronisation.
+
+Create the following tables where cloud synchronisation is implemented:
+
+1. profiles
+2. learning_preferences
+3. lesson_progress
+4. game_results
+5. vocabulary_progress
+6. speaking_attempts_metadata
+7. saved_sentences
+8. saved_words
+9. achievements
+10. daily_missions
+11. learning_streaks
+12. sync_queue
+
+Do not upload raw microphone recordings.
+
+Do not store unnecessary sensitive personal data.
+
+Use UUID primary keys.
+
+Add:
+- Foreign keys.
+- Indexes.
+- Timestamps.
+- Unique constraints.
+- Appropriate RLS policies.
+
+Use secure authentication.
+
+Allow anonymous local use.
+
+Never put Supabase service-role keys in the Android application.
+
+Do not require a Supabase project for the first offline learning session.
+
+Provide SQL migration files.
+
+Provide a setup guide for creating a free Supabase project.
+
+If a backend feature is not configured, the local application must still work.
+
+---
+
+# 20. CONTENT MANAGEMENT
+
+Make lesson content easy to extend.
+
+Use:
+- JSON content files.
+- Kotlin data models.
+- Room database.
+- Versioned content packages.
+
+Provide an architecture where future content can be downloaded as optional packs.
+
+Suggested packs:
+- Beginner English.
+- Daily Conversations.
+- Job Interviews.
+- Professional English.
+- Telugu-English.
+- Tamil-English.
+- Hindi-English.
+
+Ensure content updates do not destroy the user's existing progress.
+
+---
+
+# 21. VISUAL DESIGN AND BRANDING
+
+Create an original, polished design.
+
+The interface should feel premium, colourful, playful and modern.
+
+Design inspiration:
+- Gamified learning applications.
+- Interactive educational games.
+- Friendly 3D characters.
+- Fantasy adventure maps.
+- Modern card-based interfaces.
+
+Do not copy another application's branding, characters, illustrations or copyrighted assets.
+
+Create an original mascot named **Milo**.
+
+Milo should be:
+- Friendly.
+- Encouraging.
+- Expressive.
+- Appropriate for children and adults.
+- Present throughout the learning experience.
+
+Create:
+- App logo.
+- Launcher icon.
+- Splash screen.
+- Mascot illustrations.
+- Achievement badges.
+- Game illustrations.
+- Learning map.
+- Empty states.
+- Error illustrations.
+
+Use original or appropriately licensed assets.
+
+Do not use temporary emoji as a replacement for the final visual design.
+
+Avoid unnecessary heavy assets that make the APK excessively large.
+
+---
+
+# 22. TECHNICAL ARCHITECTURE
+
+Use a maintainable project structure.
+
+Suggested:
+
+EnglishWorld/
+  app/
+    src/main/
+      java/com/englishworld/
+        core/
+          common/
+          audio/
+          speech/
+          navigation/
+          permissions/
+        data/
+          local/
+          remote/
+          repository/
+          models/
+          sync/
+        domain/
+          models/
+          usecases/
+        features/
+          onboarding/
+          home/
+          learn/
+          vocabulary/
+          grammar/
+          translation/
+          pronunciation/
+          speaking/
+          games/
+          roleplay/
+          missions/
+          progress/
+          achievements/
+          revision/
+          profile/
+          settings/
+        ui/
+          theme/
+          components/
+        utils/
+      assets/
+        content/
+        audio/
+        images/
+      res/
+        drawable/
+        mipmap/
+        values/
+        values-night/
+
+  backend/
+    migrations/
+    policies/
+
+  content/
+    telugu/
+    tamil/
+    hindi/
+    common/
+
+  .github/
+    workflows/
+
+  docs/
+    README.md
+    SUPABASE_SETUP.md
+    BUILD_APK.md
+    TESTING.md
+    ARCHITECTURE.md
+    FREE_SERVICES.md
+
+Use:
+- Kotlin coroutines.
+- Flow and StateFlow.
+- Jetpack Compose.
+- Room.
+- DataStore.
+- ViewModels.
+- Repository pattern.
+- Unit tests.
+- UI tests.
+
+Keep dependencies stable and compatible.
+
+Avoid unnecessary third-party dependencies.
+
+Do not use deprecated libraries without a clear reason.
+
+---
+
+# 23. GITHUB ACTIONS – AUTOMATIC APK GENERATION
+
+I want to build the APK online using GitHub Actions.
+
+I do not want to depend on Android Studio on my Windows PC.
+
+Create:
+
+.github/workflows/android-build.yml
+
+Requirements:
+- Trigger on push.
+- Trigger on pull request.
+- Manual workflow dispatch.
+- Set up correct JDK.
+- Set up Android SDK.
+- Cache Gradle dependencies.
+- Run unit tests.
+- Run lint.
+- Build debug APK.
+- Upload APK as a downloadable artifact.
+
+Generate:
+
+app-debug.apk
+
+Also document how to generate a signed release APK.
+
+Do not commit signing credentials.
+
+Use GitHub Secrets for optional release signing.
+
+Use only GitHub's available free Actions allowance.
+
+The project must build without requiring paid CI.
+
+---
+
+# 24. AUTOMATED QUALITY CHECKS
+
+Before declaring completion, run:
+
+1. Gradle build.
+2. Kotlin compilation.
+3. Unit tests.
+4. Compose UI tests where practical.
+5. Lint.
+6. Database migration checks.
+7. Offline functionality tests.
+8. Speech service unavailable tests.
+9. Permission denial tests.
+10. Navigation tests.
+11. Learning progress persistence tests.
+12. Regional-language rendering tests.
+13. Audio playback tests.
+14. Game answer validation tests.
+
+Test:
+- Telugu characters.
+- Tamil characters.
+- Hindi characters.
+- English text.
+- Long text.
+- Different font sizes.
+- Low-end devices.
+- Different Android versions.
+
+Check that:
+- Buttons work.
+- Games are playable.
+- Audio controls work.
+- Progress is saved.
+- Offline content loads.
+- Regional explanations display correctly.
+- Missing speech services do not crash the app.
+- App works without authentication.
+- User can restart and resume learning.
+
+Do not claim device testing unless an actual device or emulator test has been performed.
+
+---
+
+# 25. FINAL DELIVERABLES
+
+I require the following.
+
+## A. Complete source code
+
+Provide the entire Android project.
+
+It must open in Android Studio and build using the Gradle wrapper.
+
+## B. Complete source ZIP
+
+Create:
+
+EnglishWorld-Complete-Source.zip
+
+Include:
+- Kotlin source.
+- Compose UI.
+- Gradle wrapper.
+- Resource files.
+- Learning content.
+- Original illustrations.
+- SQL migrations.
+- Supabase policies.
+- GitHub Actions.
+- README.
+- Setup instructions.
+- Testing guide.
+- Architecture documentation.
+
+Exclude:
+- Build caches.
+- Unnecessary temporary files.
+- Local secrets.
+- API keys.
+- Signing passwords.
+- Personal data.
+
+## C. Android APK
+
+Provide:
+
+EnglishWorld-debug.apk
+
+Verify that the file was successfully built.
+
+Do not provide a fake or empty APK.
+
+## D. GitHub repository
+
+Provide the complete repository setup instructions.
+
+Explain how to push the project.
+
+Explain how to trigger GitHub Actions.
+
+Explain how to download the APK artifact.
+
+## E. Backend setup
+
+Provide:
+- Supabase project creation steps.
+- SQL migration execution.
+- Authentication configuration.
+- RLS policies.
+- Storage configuration if required.
+- Environment configuration.
+
+## F. Testing report
+
+Provide:
+- Completed features.
+- Tested features.
+- Actual test results.
+- Known limitations.
+- Supported Android versions.
+- Speech service limitations.
+- Free-tier restrictions.
+
+## G. Future web version guide
+
+Explain how the learning content, progress models and backend can be reused for a future web application.
+
+---
+
+# 26. IMPLEMENTATION ORDER
+
+Do not try to build every screen superficially at once.
+
+Implement in this order.
+
+### Phase 1 – Working foundation
+
+- Android project.
+- Branding.
+- Onboarding.
+- Language selection.
+- Home screen.
+- Local database.
+- Offline learning content.
+
+### Phase 2 – Actual learning
+
+- Vocabulary.
+- Sentences.
+- Grammar.
+- Regional-language explanations.
+- Audio playback.
+- Learning progress.
+
+### Phase 3 – Regional-language speaking
+
+- Telugu input.
+- Tamil input.
+- Hindi input.
+- Speech recognition.
+- Typing fallback.
+- English translation library.
+- Pronunciation guidance.
+- Text-to-speech.
+- Speaking practice.
+
+### Phase 4 – Games
+
+- Word Hunter.
+- Sentence Builder.
+- Speak and Win.
+- Listen Detective.
+- Picture Vocabulary.
+- Grammar Detective.
+- Missing Word.
+- Match the Pairs.
+- Fast Five.
+- Conversation Challenge.
+- Memory Master.
+- Story Builder.
+
+### Phase 5 – Real-life conversation
+
+- Shopping.
+- Restaurant.
+- Travel.
+- Office.
+- Interview.
+- Hospital.
+- Friends and family.
+- Conversation companion.
+
+### Phase 6 – Engagement
+
+- Adventure map.
+- Daily missions.
+- XP.
+- Streaks.
+- Achievements.
+- Revision engine.
+- Learning history.
+
+### Phase 7 – Backend and synchronisation
+
+- Optional authentication.
+- Supabase integration.
+- Cloud progress.
+- Conflict resolution.
+- RLS.
+- Security tests.
+
+### Phase 8 – Final release
+
+- UI polish.
+- Accessibility.
+- Performance.
+- Testing.
+- GitHub Actions.
+- APK build.
+- Source ZIP.
+- Documentation.
+
+Prioritise functionality and learning quality over visual decoration.
+
+---
+
+# 27. ACCEPTANCE CRITERIA – WHEN IS THE APP REALLY COMPLETE?
+
+The application is not complete until all of the following are demonstrated.
+
+1. A new user can open EnglishWorld without creating an account.
+2. A user can choose Telugu, Tamil or Hindi.
+3. A beginner can start learning from the alphabet and basic vocabulary.
+4. A user can learn English sentences with regional-language explanations.
+5. A user can hear English words and sentences.
+6. A user can use speech input where the device supports it.
+7. A user can type a regional-language sentence when speech input is unavailable.
+8. A user can find its corresponding English learning content when available.
+9. A user can practise English speaking.
+10. A user can play the educational games.
+11. A user can complete real-life roleplay activities.
+12. A user can receive understandable corrections.
+13. Progress is saved locally.
+14. The app continues to work offline for core learning.
+15. Users can revise previously learned words.
+16. Daily missions work.
+17. The achievement system works.
+18. The app works on different Android screen sizes.
+19. Missing speech services do not crash the app.
+20. The APK builds successfully through GitHub Actions.
+21. The complete source ZIP is delivered.
+
+If any requirement is incomplete, list it honestly.
+
+Do not claim completion based on screenshots alone.
+
+---
+
+# FINAL COMMAND TO THE DEVELOPMENT AGENT
+
+Build **EnglishWorld** as a complete, attractive, interactive and free-first English-learning Android application.
+
+The most important experience is:
+
+A Telugu, Tamil or Hindi-speaking beginner opens the app, expresses a thought in their own language, learns how to say it naturally in English, hears the pronunciation, understands the sentence, practises speaking it and uses it in a real-life conversation game.
+
+Make the application welcoming to children, students and adults.
+
+The user must feel:
+
+"I can learn English without being afraid of making mistakes."
+
+Deliver the complete working Android project, the full source ZIP, a successfully built APK, GitHub Actions automation and setup documentation.
+
+**Do not stop at UI creation. Build, integrate, test and deliver the actual application.**

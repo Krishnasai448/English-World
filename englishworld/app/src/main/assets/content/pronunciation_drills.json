@@ -1,0 +1,37 @@
+[
+  {"id":"pr_vw","title":"V vs W Sounds","pair":"Very / Water","tipTe":"'V' కి పై దంతాలు కింది పెదవిని తాకుతాయి. 'W' కి పెదవులు గుండ్రంగా మారుతాయి.","tipTa":"'V' க்கு மேல் பற்கள் கீழ் உதட்டைத் தொடும். 'W' க்கு உதடுகள் வட்டமாகும்.","tipHi":"'V' में ऊपर के दाँत निचले होंठ को छूते हैं। 'W' में होंठ गोल होते हैं।","items":[
+    {"word":"Vest","contrast":"West","sentence":"I wear a warm vest in the west wind."},
+    {"word":"Vine","contrast":"Wine","sentence":"A green vine grows near the wall."},
+    {"word":"Voice","contrast":"Water","sentence":"Your voice is calm like cool water."}
+  ]},
+  {"id":"pr_pf","title":"P vs F Sounds","pair":"Pan / Fan","tipTe":"'P' రెండు పెదవులు మూసి తెరిస్తే వస్తుంది. 'F' కి గాలి పై దంతాల ద్వారా మెల్లగా వస్తుంది.","tipTa":"'P' இரு உதடுகளையும் இணைத்து ஒலிக்கிறது. 'F' மேல் பற்களிலிருந்து காற்று வெளியேறி ஒலிக்கிறது.","tipHi":"'P' दोनों होंठ मिलाकर बोलें। 'F' में हल्की हवा ऊपर के दाँतों से निकलती है।","items":[
+    {"word":"Pan","contrast":"Fan","sentence":"Turn on the fan near the hot pan."},
+    {"word":"Pin","contrast":"Fin","sentence":"I found a small pin on the floor."},
+    {"word":"Paper","contrast":"Fresh","sentence":"Please put fresh paper on the desk."}
+  ]},
+  {"id":"pr_th","title":"TH Sounds","pair":"Think / This","tipTe":"నాలుక కొనను పై దంతాల దగ్గర సున్నితంగా పెట్టి గాలిని వదలండి.","tipTa":"நாக்கின் நுனியை மேல் பற்களுக்கு அருகே மென்மையாக வைத்து ஒலிக்கவும்.","tipHi":"जीभ की नोक को हल्के से ऊपर के दाँतों के पास रखकर बोलें।","items":[
+    {"word":"Think","contrast":"Thank","sentence":"Thank you for helping me think clearly."},
+    {"word":"Three","contrast":"This","sentence":"This book has three short stories."},
+    {"word":"Weather","contrast":"Brother","sentence":"My brother loves this cool weather."}
+  ]},
+  {"id":"pr_rl","title":"R vs L Sounds","pair":"Right / Light","tipTe":"'L' కి నాలుక కొన పై పళ్ళ వెనుక తాకుతుంది. 'R' కి నాలుక కొంచెం వెనుకకు వంగుతుంది.","tipTa":"'L' க்கு நாக்கு மேல் பற்களின் பின்புறம் தொடும். 'R' க்கு நாக்கு சற்று பின்னோக்கி வளைகிறது.","tipHi":"'L' में जीभ दाँतों के ठीक पीछे छूती है। 'R' में जीभ हल्की पीछे मुड़ती है।","items":[
+    {"word":"Right","contrast":"Light","sentence":"Turn right near the bright green light."},
+    {"word":"Read","contrast":"Lead","sentence":"Please read the first line clearly."},
+    {"word":"Rice","contrast":"Like","sentence":"I like to eat warm rice and dal."}
+  ]},
+  {"id":"pr_ssh","title":"S vs SH Sounds","pair":"See / She","tipTe":"'S' కి చిరునవ్వులా పెదవులు ఉంటాయి. 'SH' కి పెదవులు కొంచెం ముందుకు వస్తాయి.","tipTa":"'S' க்கு உதடுகள் விரியும். 'SH' க்கு உதடுகள் சிறிது முன்னோக்கி குவியும்.","tipHi":"'S' बोलते समय होंठ हल्के खिंचते हैं। 'SH' में होंठ थोड़े आगे गोल होते हैं।","items":[
+    {"word":"See","contrast":"She","sentence":"I can see that she is smiling."},
+    {"word":"Seat","contrast":"Sheet","sentence":"Please take a seat near the window."},
+    {"word":"Ship","contrast":"Sip","sentence":"Take a slow sip of warm tea."}
+  ]},
+  {"id":"pr_vowel","title":"Short vs Long Vowels","pair":"Ship / Sheep","tipTe":"'Ship' పొట్టి 'ఇ' శబ్దం, 'Sheep' పొడుగు 'ఈ' శబ్దం. ఈ తేడా అర్థాన్ని మారుస్తుంది!","tipTa":"'Ship' குறுகிய 'இ' ஒலி, 'Sheep' நீண்ட 'ஈ' ஒலி.","tipHi":"'Ship' में छोटी 'इ' और 'Sheep' में बड़ी 'ई' की आवाज़ होती है।","items":[
+    {"word":"Ship","contrast":"Sheep","sentence":"The white sheep stayed off the ship."},
+    {"word":"Live","contrast":"Leave","sentence":"We live here and leave at eight."},
+    {"word":"Full","contrast":"Fool","sentence":"The cup is full of fresh milk."}
+  ]},
+  {"id":"pr_stress","title":"Word Stress & Rhythm","pair":"PRES-ent / pre-SENT","tipTe":"ముఖ్యమైన అక్షర సమూహాన్ని కొంచెం గట్టిగా మరియు స్పష్టంగా పలికితే ఇంగ్లీష్ సహజంగా వినిపిస్తుంది.","tipTa":"முக்கிய அசையைச் சற்று அழுத்தமாகப் பேசினால் ஆங்கிலம் இயல்பாக இருக்கும்.","tipHi":"मुख्य हिस्से (syllable) पर थोड़ा ज़ोर देकर बोलने से अंग्रेज़ी स्वाभाविक लगती है।","items":[
+    {"word":"Important","contrast":"im-POR-tant","sentence":"Daily practice is very important."},
+    {"word":"Comfortable","contrast":"COMF-ter-bul","sentence":"Please sit down and feel comfortable."},
+    {"word":"Opportunity","contrast":"op-por-TU-ni-ty","sentence":"Every mistake is a learning opportunity."}
+  ]}
+]

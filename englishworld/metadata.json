@@ -1,0 +1,6 @@
+{
+  "name": "EnglishWorld",
+  "description": "Think in Your Language. Speak Confidently in English. Offline-first English learning app for Telugu, Tamil, Hindi, and English learners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
