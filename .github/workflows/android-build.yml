@@ -26,6 +26,8 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools platforms;android-37 build-tools;37.0.0
 
       - name: Cache Gradle dependencies
         uses: actions/cache@v4
@@ -33,7 +35,7 @@ jobs:
           path: |
             ~/.gradle/caches
             ~/.gradle/wrapper
-          key: ${{ runner.os }}-gradle-${{ hashFiles('englishworld/**/*.gradle*', 'englishworld/gradle-wrapper.properties', 'englishworld/gradle/libs.versions.toml') }}
+          key: ${{ runner.os }}-gradle-${{ hashFiles('englishworld/**/*.gradle*', 'englishworld/gradle/wrapper/gradle-wrapper.properties', 'englishworld/gradle/libs.versions.toml') }}
           restore-keys: |
             ${{ runner.os }}-gradle-
 
